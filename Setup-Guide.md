@@ -33,22 +33,6 @@ When you are ready, click the Install button to install Unreal Engine 5.4.4 to y
 Once UE5.4.4 is installed, you may move on to the next step (NinjaCharacter).
 
 
-## NinjaCharacter
-When UE5.4.4 has finished installation, you’ll next have to add the NinjaCharacter plugin to the installation folders.  
-This plugin is necessary for Sonic Springworks to function.  
-
-Download the plugin from [this link](https://drive.google.com/file/d/1St-45WxbFPU5jzhmYtO9-3pvc5cmHRzd/view?usp=sharing).
-
-Once downloaded, extract the contents of the ZIP to the following location.  
-`C:\Program Files\Epic Games\UE_5.4\Engine\Plugins`  
-Alternatively, you may extract the contents of the ZIP, then copy them to this path.  
-
-When copied, the Plugins folder should look something like this.  
-<img width="313" height="275" alt="SetupNinja0" src="https://github.com/user-attachments/assets/6b67900a-4777-43c3-b442-1e8d706abb7c" />  
-
-No further action is needed. You may move on to the next step (Project Files).
-
-
 ## Project Files
 There are a few ways to download the project files. This guide will cover three methods. 
 * Downloading from Releases  
@@ -110,3 +94,21 @@ Once you've selected your fork and the place to clone to, click the blue "Clone"
 Now you'll be able to work on your project and push the files to your fork for safe keeping.  
 
 For more information about using GitHub Desktop, see [the official website](https://github.com/apps/desktop).
+
+
+## NinjaCharacter (v1.0, v1.0.1 ONLY)
+If you downloaded Sonic Springworks' project files from the main branch or release v1.1 or later, you may skip this section.
+  
+If you downloaded Sonic Springworks' via release v1.0 or v1.0.1, then you will need to set up the NinjaCharacter plugin in UE5.4.4's installation folder.
+This plugin is necessary for Sonic Springworks to function.  
+
+Download the plugin from [this link](https://drive.google.com/file/d/1St-45WxbFPU5jzhmYtO9-3pvc5cmHRzd/view?usp=sharing).
+
+Once downloaded, extract the contents of the ZIP to the following location.  
+`C:\Program Files\Epic Games\UE_5.4\Engine\Plugins`  
+Alternatively, you may extract the contents of the ZIP, then copy them to this path.  
+
+When copied, the Plugins folder should look something like this.  
+<img width="313" height="275" alt="SetupNinja0" src="https://github.com/user-attachments/assets/6b67900a-4777-43c3-b442-1e8d706abb7c" />  
+
+No further action is needed. Sonic Springworks should now correctly launch.
