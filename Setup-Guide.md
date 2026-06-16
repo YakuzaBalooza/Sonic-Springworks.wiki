@@ -30,7 +30,7 @@ _I personally uninstall the Templates, etc. to save on disk space, as I don’t 
 
 When you are ready, click the Install button to install Unreal Engine 5.4.4 to your system.  
 
-Once UE5.4.4 is installed, you may move on to the next step (NinjaCharacter).
+Once UE5.4.4 is installed, you may move on to the next step.
 
 
 ## Project Files
